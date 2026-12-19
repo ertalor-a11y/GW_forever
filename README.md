@@ -4,12 +4,12 @@ An unofficial graphics mod for **Guild Wars 1** on Windows. It adds a day and ni
 
 ## Downloads · Téléchargements
 
-[**GitHub Releases**](https://github.com/ertalor-a11y/GW_forever/releases) · v0.1.2
+[Release notes · Notes de version v0.1.2](https://github.com/ertalor-a11y/GW_forever/releases/tag/v0.1.2)
 
-| File | Choose this if you want to… |
+| Download | Contents |
 | --- | --- |
-| **GW_Forever_v0.1.2_EN.zip** | **Play** with the mod. Includes the DLL, instructions and both languages. |
-| **GW_Forever_v0.1.2_Source.zip** | **Build** the mod. Includes C++ code, shaders, dependencies and `BUILD.txt` for Visual Studio 2022. |
+| [**GW_Forever_v0.1.2_EN.zip**](https://github.com/ertalor-a11y/GW_forever/releases/download/v0.1.2/GW_Forever_v0.1.2_EN.zip) | **For players** · Ready-to-use DLL and instructions. Includes English and French. |
+| [GW_Forever_v0.1.2_Source.zip](https://github.com/ertalor-a11y/GW_forever/releases/download/v0.1.2/GW_Forever_v0.1.2_Source.zip) | **For developers** · C++ code, shaders, dependencies and `BUILD.txt` for Visual Studio 2022. |
 
 For the full project, choose the ZIP ending in `_Source.zip`. GitHub’s automatic “Source code” archives only contain this README.
 
@@ -23,7 +23,7 @@ To uninstall, close the game, remove the GW Forever DLL and restore your previou
 
 ## Installation en français
 
-1. Ferme Guild Wars et extrais le fichier `GW_Forever_v0.1.2_EN.zip` hors du dossier du jeu. Il inclut le français.
+1. Ferme Guild Wars et extrais [le ZIP prêt à jouer](https://github.com/ertalor-a11y/GW_forever/releases/download/v0.1.2/GW_Forever_v0.1.2_EN.zip) hors du dossier du jeu. Il inclut le français.
 2. Copie uniquement `d3d9.dll` à côté de `Gw.exe`. Sauvegarde d’abord ton ancienne DLL de GW Forever. Si elle appartient à un autre mod, ne l’écrase pas.
 3. Lance le jeu, appuie sur **Inser** et sélectionne **FR**. La touche **F10** suspend les effets.
 
